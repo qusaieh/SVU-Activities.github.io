@@ -1,0 +1,357 @@
+/* ▬▬▬▬▬▬▬▬ Majestic Theme System ▬▬▬▬▬▬▬▬ */
+
+/* Light Mode: Clear Morning Sky */
+[data-bs-theme="light"] body {
+    background: linear-gradient(180deg, #87CEEB 0%, #E0F7FA 100%);
+    background-attachment: fixed;
+    color: #01579b;
+}
+
+/* Light Mode Navbar: Clouds/Horizon */
+[data-bs-theme="light"] .majestic-nav {
+    background: linear-gradient(90deg, #0288d1 0%, #26c6da 100%) !important;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Dark Mode: Royal Deep Purple Nebula */
+[data-bs-theme="dark"] body {
+    background: radial-gradient(circle at center, #2D0B5A 0%, #1A0533 60%, #0D021A 100%);
+    background-attachment: fixed;
+    color: #f1f1f1;
+}
+
+/* Smooth "Majestic" Page Transition */
+body {
+    transition: background 0.8s cubic-bezier(0.4, 0, 0.2, 1), color 0.5s ease;
+}
+
+/* ▬▬▬▬▬▬▬▬ Fixed Height Slider Fix ▬▬▬▬▬▬▬▬ */
+
+/* This prevents the page from jumping when images change */
+#mainSlider .carousel-item {
+    height: 450px; /* Fixed height for all images */
+    background-color: #000; /* Black bars if image is too small */
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+    #mainSlider .carousel-item img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover; /* This crops the image perfectly to fill the 450px */
+        object-position: center;
+    }
+
+
+
+
+/* ▬▬▬▬▬▬▬▬ Enhanced Majestic Navbar ▬▬▬▬▬▬▬▬ */
+.majestic-nav {
+    background: linear-gradient(135deg, #001f3f 0%, #003366 50%, #001f3f 100%) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid rgba(255, 215, 0, 0.4);
+    padding: 1.2rem 0;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+    /* Base Link Style */
+    .majestic-nav .nav-link {
+        color: rgba(255, 255, 255, 0.85) !important;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        padding: 10px 25px !important;
+        transition: all 0.4s ease-in-out;
+    }
+
+        /* THE CLEAN MAJESTIC GLOW (No more yellow) */
+        .majestic-nav .nav-link:hover {
+            color: #ffffff !important;
+            /* Pure Diamond White Glow - Clean and Sharp */
+            text-shadow: 0 0 10px #fff, 0 0 20px rgba(255, 255, 255, 0.6), 0 0 40px rgba(255, 255, 255, 0.4);
+            transform: translateY(-4px) scale(1.1);
+        }
+
+        /* Active Page Indicator - Soft White Halo */
+        .majestic-nav .nav-link.active {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50px;
+            color: #fff !important;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+
+/* Dark Mode: Royal Purple & Gold Glow */
+[data-bs-theme="dark"] .majestic-nav {
+    background: linear-gradient(135deg, #2D0B5A 0%, #1A0533 100%) !important;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.6) !important;
+    box-shadow: 0 5px 30px rgba(138, 43, 226, 0.5);
+}
+
+    /* Dark Mode: Electric Purple Glow */
+    [data-bs-theme="dark"] .majestic-nav .nav-link:hover {
+        /* Royal Purple/Violet aura - fits the nebula background perfectly */
+        text-shadow: 0 0 10px #fff, 0 0 25px #bf40ff, 0 0 45px #bf40ff;
+    }
+
+/* Fix the Navbar Brand Glow */
+.navbar-brand {
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #fff !important;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Pure white glow */
+}
+
+
+
+#mainSlider .carousel-item {
+    /* 1. Increase height to 600px or 700px to show "more" of the image */
+    height: 600px;
+    border-radius: 25px; /* Keep the smooth majestic edges */
+    overflow: hidden;
+    background-color: transparent; /* Remove the black background */
+}
+
+    #mainSlider .carousel-item img {
+        height: 100%;
+        width: 100%;
+        /* 2. Switch back to cover so it fills the space edge-to-edge */
+        object-fit: cover;
+        /* 3. Adjust this to 'top' if you want to see the top of the images more */
+        object-position: center;
+    }
+
+
+
+.card-body {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+    .card-body .badge {
+        margin-top: auto !important;
+        margin-bottom: 10px !important;
+        align-self: start;
+    }
+
+    .card-body .btn {
+        width: 100%;
+    }
+
+.card-body {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+    .card-body .btn {
+        margin-top: auto !important;
+        display: block;
+        width: fit-content;
+        align-self: flex-start;
+    }
+
+.card-text {
+    margin-bottom: 20px;
+}
+
+#message-editor {
+    min-height: 200px;
+    text-align: right;
+}
+
+[data-bs-theme="dark"] #message-editor {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    border-color: var(--bs-border-color);
+}
+
+.rounded-top.bg-light {
+    background-color: var(--bs-tertiary-bg) !important;
+    border-color: var(--bs-border-color) !important;
+}
+
+.btn-outline-secondary.active-format {
+    background-color: #0d6efd !important;
+    color: white !important;
+    border-color: #0d6efd !important;
+}
+
+
+/* Majestic Theme Toggle Button */
+#darkModeBtn {
+    border: none;
+    border-radius: 50px; /* Makes it a pill/orb shape */
+    padding: 8px 15px;
+    font-size: 1.2rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Light Mode Hover: Golden Sun Glow */
+[data-bs-theme="light"] #darkModeBtn:hover {
+    background: #FFD700 !important; /* Gold */
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+    transform: scale(1.1) rotate(15deg);
+}
+
+/* Dark Mode Hover: Purple Moonlight Glow */
+[data-bs-theme="dark"] #darkModeBtn {
+    background: rgba(45, 11, 90, 0.4) !important;
+    border-color: rgba(135, 94, 232, 0.4);
+}
+
+    [data-bs-theme="dark"] #darkModeBtn:hover {
+        background: #8A2BE2 !important; /* Blue Violet */
+        box-shadow: 0 0 20px rgba(138, 43, 226, 0.6);
+        transform: scale(1.1) rotate(-15deg);
+    }
+
+
+
+
+/* ▬▬▬▬▬▬▬▬ Majestic Glass Form ▬▬▬▬▬▬▬▬ */
+
+/* ▬▬▬▬▬▬▬▬ Majestic Light Mode Form ▬▬▬▬▬▬▬▬ */
+
+[data-bs-theme="light"] .card {
+    /* Soft Blue-ish Glass effect */
+    background: rgba(255, 255, 255, 0.4) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), 0 0 15px rgba(255, 255, 255, 0.5);
+    border-radius: 25px !important;
+}
+
+/* Elegant Inputs for Light Mode */
+[data-bs-theme="light"] .form-control {
+    background: rgba(255, 255, 255, 0.5) !important;
+    border: 1px solid rgba(255, 255, 255, 0.8) !important;
+    color: #01579b !important; /* Deep Sky Blue Text */
+    border-radius: 12px;
+}
+
+    /* Glowing Blue Focus */
+    [data-bs-theme="light"] .form-control:focus {
+        background: rgba(255, 255, 255, 0.8) !important;
+        border-color: #0288d1 !important;
+        box-shadow: 0 0 15px rgba(2, 136, 209, 0.3);
+    }
+
+/* Sky Blue Gradient Button for Light Mode */
+[data-bs-theme="light"] .btn-primary {
+    background: linear-gradient(135deg, #0288d1 0%, #26c6da 100%) !important;
+    border: none !important;
+    color: white !important;
+    box-shadow: 0 4px 15px rgba(2, 136, 209, 0.3);
+}
+
+/* Light Mode Toolbar Styling */
+[data-bs-theme="light"] .bg-light.rounded-top {
+    background: rgba(255, 255, 255, 0.3) !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+
+[data-bs-theme="dark"] .card {
+    background: rgba(45, 11, 90, 0.2) !important; /* Translucent deep purple */
+    backdrop-filter: blur(15px); /* Frosty glass effect */
+    border: 1px solid rgba(191, 64, 255, 0.3) !important; /* Purple glow border */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 20px rgba(191, 64, 255, 0.1); /* Soft outer aura */
+    border-radius: 25px !important;
+}
+
+/* Modernizing the Input Fields */
+[data-bs-theme="dark"] .form-control {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+    border-radius: 12px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+    /* Glowing Focus Effect for Inputs */
+    [data-bs-theme="dark"] .form-control:focus {
+        background: rgba(255, 255, 255, 0.1) !important;
+        border-color: #bf40ff !important;
+        box-shadow: 0 0 15px rgba(191, 64, 255, 0.4);
+        outline: none;
+    }
+
+/* The Message Editor (The Big Box) */
+#message-editor {
+    border-radius: 0 0 15px 15px !important;
+    border-top: none !important;
+}
+
+/* Styling the Send Button to match the theme */
+.btn-primary {
+    background: linear-gradient(135deg, #bf40ff 0%, #7d00cc 100%) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 15px !important;
+    transition: all 0.3s ease !important;
+}
+
+    .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(191, 64, 255, 0.4);
+    }
+
+/* ▬▬▬▬▬▬▬▬ Unified Form Dimensions (Prevents Shifting) ▬▬▬▬▬▬▬▬ */
+
+/* Apply to both Light and Dark modes */
+.form-control, #message-editor {
+    padding: 14px 18px !important; /* Forces same internal spacing */
+    border-width: 1px !important; /* Forces same border thickness */
+    margin: 0 !important; /* Removes hidden margins */
+    transition: all 0.3s ease; /* Smoothly animates color changes */
+    font-size: 16px !important;
+}
+
+/* Ensure the card container stays the same size */
+.card {
+    border-width: 1px !important;
+    padding: 2rem !important; /* Constant padding for the form container */
+}
+
+/* ▬▬▬▬▬▬▬▬ Light Mode Specific Colors (Now Matching Dark Mode Layout) ▬▬▬▬▬▬▬▬ */
+
+[data-bs-theme="light"] .form-control {
+    background: rgba(255, 255, 255, 0.5) !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important; /* Visible but thin border */
+    color: #1a0533 !important;
+}
+
+/* Match the toolbar height to the dark mode version */
+[data-bs-theme="light"] .bg-light.rounded-top {
+    padding: 8px !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+    border-bottom: none !important;
+}
+
+
+/* Styling the formatting toolbar */
+.bg-light.rounded-top {
+    background: rgba(191, 64, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-bottom: none !important;
+    border-radius: 15px 15px 0 0 !important;
+}
+
+.btn-outline-secondary {
+    color: rgba(255, 255, 255, 0.7) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}

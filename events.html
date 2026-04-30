@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كل الفعاليات</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark majestic-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">دليل فعاليات الجامعة</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="events.html">الفعاليات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">حول الدليل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <button id="darkModeBtn" class="ms-2">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+
+        <h2 class="text-center mb-4">جميع الفعاليات</h2>
+
+        <div class="card p-3 mb-4 shadow-sm">
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <input type="text" id="searchInput" class="form-control" placeholder="بحث عن فعالية...">
+                </div>
+                <div class="col-md-3">
+                    <select id="categoryFilter" class="form-control">
+                        <option value="">كل التصنيفات</option>
+                        <option value="ثقافة">ثقافة</option>
+                        <option value="رياضة">رياضة</option>
+                        <option value="موسيقى">موسيقى</option>
+                        <option value="ورشات">ورشات</option>
+                        <option value="تقنية">تقنية</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <input type="date" id="dateFilter" class="form-control">
+                </div>
+                <div class="col-md-3">
+                    <select id="locationFilter" class="form-control">
+                        <option value="">كل المواقع</option>
+                        <option value="الحرم الرئيسي">الحرم الرئيسي</option>
+                        <option value="الملعب">الملعب</option>
+                        <option value="المسرح الجامعي">المسرح الجامعي</option>
+                        <option value="قاعة المؤتمرات">قاعة المؤتمرات</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4" id="eventsContainer">
+
+            <div class="col-md-4 event-card" data-category="ثقافة" data-location="الحرم الرئيسي" data-date="2026-05-20">
+                <div class="card h-100">
+                    <img src="img/event1.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">مهرجان الثقافة الجامعي</h5>
+                        <p class="card-text">مهرجان يجمع الفنون والتراث والإبداع الطلابي.</p>
+                        <p class="text-muted small">التاريخ: 2026-05-20</p>
+                        <p class="text-muted small">المكان: الحرم الرئيسي</p>
+                        <span class="badge bg-primary">ثقافة</span>
+                        <a href="event.html?id=1" class="btn btn-primary w-100 mt-3">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 event-card" data-category="رياضة" data-location="الملعب" data-date="2026-05-18">
+                <div class="card h-100">
+                    <img src="img/event2.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">بطولة كرة السلة</h5>
+                        <p class="card-text">منافسة قوية بين كليات الجامعة.</p>
+                        <p class="text-muted small">التاريخ: 2026-05-18</p>
+                        <p class="text-muted small">المكان: الملعب</p>
+                        <span class="badge bg-success">رياضة</span>
+                        <a href="event.html?id=2" class="btn btn-primary w-100 mt-3">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 event-card" data-category="موسيقى" data-location="المسرح الجامعي" data-date="2026-05-22">
+                <div class="card h-100">
+                    <img src="img/event4.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">حفل الموسيقى السنوي</h5>
+                        <p class="card-text">أمسية موسيقية بمشاركة فرق طلابية.</p>
+                        <p class="text-muted small">التاريخ: 2026-05-22</p>
+                        <p class="text-muted small">المكان: المسرح الجامعي</p>
+                        <span class="badge bg-warning text-dark">موسيقى</span>
+                        <a href="event.html?id=3" class="btn btn-primary w-100 mt-3">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 event-card" data-category="ورشات" data-location="قاعة المؤتمرات" data-date="2026-05-25">
+                <div class="card h-100">
+                    <img src="img/event5.jpeg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">ورشة تطوير الويب</h5>
+                        <p class="card-text">ورشة عملية لتعلم HTML وCSS وJavaScript.</p>
+                        <p class="text-muted small">التاريخ: 2026-05-25</p>
+                        <p class="text-muted small">المكان: قاعة المؤتمرات</p>
+                        <span class="badge bg-danger">ورشات</span>
+                        <a href="event.html?id=4" class="btn btn-primary w-100 mt-3">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 event-card" data-category="تقنية" data-location="الحرم الرئيسي" data-date="2026-05-28">
+                <div class="card h-100">
+                    <img src="img/event3.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">معرض المشاريع الطلابية</h5>
+                        <p class="card-text">عرض لأفضل مشاريع الطلاب في التقنية والابتكار.</p>
+                        <p class="text-muted small">التاريخ: 2026-05-28</p>
+                        <p class="text-muted small">المكان: الحرم الرئيسي</p>
+                        <span class="badge bg-info text-dark">تقنية</span>
+                        <a href="event.html?id=5" class="btn btn-primary w-100 mt-3">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-body-tertiary text-center py-4 mt-5">
+        <p>© جميع الحقوق محفوظة للجامعة الافتراضية</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
